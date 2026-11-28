@@ -44,9 +44,9 @@ export default function GenerateResearchSchema(
         "@type": "Person",
         "@id": author.name,
         name: author.name,
+        email: author.email ?? undefined,
         sameAs: author.link ?? undefined,
-        url:
-          author.link ?? `${getWebsiteUrl()}${research.permalink}`,
+        url: author.link ?? `${getWebsiteUrl()}${research.permalink}`,
       };
     }),
     potentialAction: [

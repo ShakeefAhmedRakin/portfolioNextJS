@@ -93,6 +93,7 @@ export const research = defineCollection({
           name: s.string(),
           title: s.string(),
           link: s.string().nullable(),
+          email: s.string().nullable().optional(),
         }),
       ),
       abstract: s.string(),

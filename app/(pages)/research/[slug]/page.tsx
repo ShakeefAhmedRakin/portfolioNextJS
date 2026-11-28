@@ -128,7 +128,7 @@ export default async function ResearchPage({
                   </>
                 )}
                 {currentResearch.isPublished ? (
-                  <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
+                  <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1 mt-2">
                     {currentResearch.paperLinks?.link && (
                       <Link
                         href={currentResearch.paperLinks?.link}
@@ -136,7 +136,7 @@ export default async function ResearchPage({
                         rel="noopener noreferrer"
                         className={buttonVariants({
                           variant: "secondary",
-                          className: "touch-manipulation bg-transparent",
+                          className: "touch-manipulation bg-transparent w-full",
                         })}
                       >
                         <PiNewspaperLight />
@@ -150,13 +150,19 @@ export default async function ResearchPage({
                         rel="noopener noreferrer"
                         className={buttonVariants({
                           variant: "secondary",
-                          className: "touch-manipulation bg-transparent",
+                          className: "touch-manipulation bg-transparent w-full",
                         })}
                       >
                         <PiNewspaperLight />
                         View PDF
                       </Link>
                     )}
+                    {!currentResearch.paperLinks?.link &&
+                      !currentResearch.paperLinks?.linkToPDF && (
+                        <TypographyP className="text-foreground/70 font-light italic" level="small">
+                          Links Not Yet Available
+                        </TypographyP>
+                      )}
                   </div>
                 ) : (
                   <div className="py-1 text-center text-sm text-red-500">
@@ -180,7 +186,7 @@ export default async function ResearchPage({
                         href={author.link}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:text-primary/100 inline-flex min-h-11 touch-manipulation items-center underline underline-offset-4 duration-300"
+                        className="hover:text-primary/100 underline underline-offset-4 duration-300"
                       >
                         {author.name}
                       </Link>
@@ -191,6 +197,11 @@ export default async function ResearchPage({
                   {author.title && (
                     <h4 className="mt-1 text-xs font-light">{author.title}</h4>
                   )}
+                  {author.email && (
+                    <span className="mt-1 block text-xs font-light text-foreground/60">
+                      {author.email}
+                    </span>
+                  )}
                 </li>
               ))}
             </ol>
@@ -199,7 +210,7 @@ export default async function ResearchPage({
             <h2 className={headingVariants({ level: "h4", weight: "light" })}>
               ABSTRACT
             </h2>
-            <TypographyP className="text-foreground/70">
+            <TypographyP className="text-foreground/70 font-light">
               {currentResearch.abstract}
             </TypographyP>
           </section>
