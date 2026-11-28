@@ -2,6 +2,7 @@
 import { siteNavigation } from "@/content/site-navigation";
 import { cn } from "@/lib/utils";
 import { externalLinkProps, isNavActive } from "@/lib/utils/navigation";
+import { GoLinkExternal } from "react-icons/go";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -24,7 +25,7 @@ export default function NavigationDesktop() {
                     isActive ? "border-b-primary" : "border-b-primary/10",
                   )}
                 >
-                  {link.label}
+                  {link.label} {link.isExternal && <GoLinkExternal size={12} className="inline-block mb-0.5" />}
                 </Link>
               </li>
             );

@@ -5,78 +5,81 @@ import { SectionWrapper } from "@/components/ui/wrappers";
 import SiteConfig from "@/content/site-config";
 import Image from "next/image";
 import Link from "next/link";
+import { GoLinkExternal } from "react-icons/go";
 
 export default function HeroSection() {
   return (
     <SectionWrapper innerClassName="flex justify-between items-center flex-col lg:flex-row gap-8">
-      <div className="animate-fade-up animate-ease animate-delay-200 animate-duration-[1500ms] animate-once relative flex items-center justify-center">
+      <div className="animate-fade-up animate-ease animate-delay-200 animate-duration-[1500ms] animate-once relative aspect-video w-full shrink-0 lg:aspect-square lg:w-87.5">
         <Image
           src={SiteConfig.gallery.aboutHeroImage.src}
           blurDataURL={SiteConfig.gallery.aboutHeroImage.blurURL}
           placeholder="blur"
-          height={350}
           priority
           fetchPriority="high"
-          width={350}
-          sizes="(min-width: 1024px) 350px, 70vw"
+          fill
+          sizes="(min-width: 1024px) 350px, 100vw"
           title={SiteConfig.gallery.aboutHeroImage.name}
           draggable={false}
           alt={SiteConfig.gallery.aboutHeroImage.name}
-          className="aspect-square rounded-[50px] object-cover"
+          className="rounded-[50px] object-cover"
+          style={{ objectPosition: "50% 29%" }}
         />
       </div>
       <div className="animate-fade-up animate-ease animate-delay-800 animate-duration-[1500ms] animate-once flex-1 space-y-2.5">
         <TypographyH1 className="font-light">ABOUT ME</TypographyH1>
         <TypographyP className="text-foreground/65 mt-2">
-          I&apos;m a{" "}
-          <span className="text-foreground/80 font-semibold">
-            {SiteConfig.title}
-          </span>{" "}
-          based in{" "}
+          I&apos;m a software engineer based in{" "}
           <span className="text-foreground/80 font-semibold">
             {SiteConfig.location}
           </span>
-          . I specialize in scalable web, mobile, and desktop ecosystems,
-          architecting end-to-end SaaS products, migrating legacy
-          infrastructures, and shipping production-grade AI/ML pipelines.
-          Outside of work, I&apos;m into music, gaming, and anime.
+          , who enjoys solving complex engineering problems and turning ideas
+          into well-structured products. I care deeply about writing clean,
+          modular code, designing systems that scale, and building solutions
+          that remain maintainable as they grow. Outside of engineering,
+          I&apos;m into music, gaming, and anime.
         </TypographyP>
-        <div className="space-y-2 space-x-2">
-          <ScrollLink
-            to="experience"
-            as="button"
-            className={buttonVariants({
-              variant: "outline",
-              size: "lg",
-              className: "w-36 bg-transparent text-xs",
-            })}
-          >
-            Work Experience
-          </ScrollLink>
-          <ScrollLink
-            to="expertise"
-            as="button"
-            className={buttonVariants({
-              variant: "outline",
-              size: "lg",
-              className: "w-36 bg-transparent text-xs",
-            })}
-          >
-            Technical Expertise
-          </ScrollLink>
+        <div className="mt-4 flex w-full flex-col gap-2 md:max-w-none md:flex-row">
+          <div className="flex w-full md:w-auto">
+            <ScrollLink
+              to="experience"
+              as="button"
+              className={buttonVariants({
+                variant: "outline",
+                size: "lg",
+                className:
+                  "min-w-0 flex-1 border-r-0 bg-transparent text-xs md:w-36! md:flex-none",
+              })}
+            >
+              Work Experience
+            </ScrollLink>
+            <ScrollLink
+              to="expertise"
+              as="button"
+              className={buttonVariants({
+                variant: "outline",
+                size: "lg",
+                className:
+                  "min-w-0 flex-1 bg-transparent text-xs md:w-36! md:flex-none",
+              })}
+            >
+              Technical Expertise
+            </ScrollLink>
+          </div>
           <Link
             href={SiteConfig.resumeLink}
             target="_blank"
             rel="noopener noreferrer"
             className={buttonVariants({
-              className: "w-36 text-xs",
+              className: "w-full! text-xs md:w-36!",
               variant: "default",
               size: "lg",
             })}
             title="Full Resume"
             aria-label="View Full Resume"
           >
-            Full Resume
+            Full Resume{" "}
+            <GoLinkExternal size={10} className="mb-0.5 inline-block" />
           </Link>
         </div>
       </div>

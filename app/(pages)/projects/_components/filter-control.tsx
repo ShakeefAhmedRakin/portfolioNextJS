@@ -46,7 +46,7 @@ function FilterButton({
       className={buttonVariants({
         variant: "secondary",
         size: "sm",
-        className: "group py-4.5",
+        className: "group py-4.5 bg-black/30! backdrop-blur-sm!",
       })}
     >
       <div className="border-primary flex aspect-square w-4.5 items-center justify-center border">

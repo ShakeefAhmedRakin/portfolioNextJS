@@ -31,16 +31,19 @@ export default function RootLayout({
         <GoogleAnalytics />
         <Toaster />
         <ClientObserver />
-        <div className="absolute -top-[90px] z-0 h-screen w-full overflow-hidden">
+        <div className="absolute -top-22.5 pointer-events-none z-0 h-screen w-full overflow-hidden">
           <Spotlight />
         </div>
         <SiteHeader />
 
-        <main className="relative mt-[90px] min-h-[80vh]">
+        <main className="relative mt-22.5 min-h-[80vh]">
           <BackgroundGridOverlay />
           {children}
         </main>
         <SiteFooter />
+        <div className="absolute rotate-180 bottom-0 z-0 h-screen w-full pointer-events-none overflow-hidden">
+          <Spotlight />
+        </div>
         {shouldRenderVercelAnalytics && (
           <>
             <Analytics />

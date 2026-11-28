@@ -18,9 +18,9 @@ const SiteConfig = {
     },
     aboutHeroImage: {
       name: `${fullName} | About Image`,
-      src: `/images/branding/hero-about.webp`,
+      src: `/images/branding/hero-about-2.webp`,
       blurURL:
-        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAIAAAACUFjqAAAACXBIWXMAAAsTAAALEwEAmpwYAAABQUlEQVR4nAE2Acn+AF9zcnOJiFVxclJyckFQUU5TV5mRh8q9raqSkMKqoAA9V2J3jZFVZWsjMDQRCAcUCAcUEBCgjHuwopWhoJ0AT2twiaKmSm15PEFCfEQsrVc3SycffWZVmoN0cZCdAFZgU5CkpU1kaU9XVKNkRrNOK5NkT2JwbFdZV1NfYQBaZVqKm5dieXN5fnKDTDSCNR5/eGxkf3ppeHJ1hH0AipaSnqejw6+e16aPrFQxpEoq36SQ1r+vi46IeIB9ACUmJcifjve5oO25o9B6WsN3WPO2oPq4n6J2aAUGCABJPzruuaLqtZ/xuaLprJTpqZL0t6D0uKHztZ83LCgAkXtv8L6m3K2X8beg8rWe8rae8rOb4KKL+bigg2FWAMGjk/bIs9SokuqynPCym/Cwme6tlsuRe/e6osqSgMoNnPnNXe+IAAAAAElFTkSuQmCC",
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAALCAYAAABCm8wlAAABVklEQVR4ARzOyypEcQCA8W/+c5rDjBlz5oJEUYiSWIiNB7BjoTyDBS9AouwsFMkleQGUhY1moZQa5TbGJbdpEoc5xtzMGc3tb7L5ll8/sbW0IIN7s/JoZ06eBjbkyuKknJ+dkONjw7K3u1MKZ40N7A3YymlS+iM2RUVzu/F5NTTNhfDVe7B7Gsnh5+DogcvgNeWyBYezBpezFmHG3zEzKaqdXjpdDo5Prvn8SlROCvYqFaFiYlUs2FUJHj897R34lB8olbAIEFZHHcXfHGouTGuTSkOzi74WQZc/T75UQEzNLLO6vs1r1EDmPhkdcHMW0gnfRlDMJKJ/cJCRoTby+QLvHwY3YZ3z+zcCV3FuIjFEOBSCWIzAhUEsWaTKq3L5lMJq/QcgopEoxkuC3cN7NvefmV4LotkE8e8E6Z8sIl7J1l2WZDrL24eOkUhxEdHJZLKY5i9/AAAA//8wjKkWAAAABklEQVQDANNsko0TMFhYAAAAAElFTkSuQmCC",
     },
     // ADD MORE IMAGES HERE IF NEEDED, MAKE SURE TO ADD BLUR DATA URL FROM HERE ( https://blur-data-url.com/ )
     // ALSO UPDATE THE BLUR URLS IF YOU UPDATE ANY IMAGES
@@ -28,10 +28,12 @@ const SiteConfig = {
   birthPlace: birthPlace,
   location: "Dhaka, Bangladesh",
   gender: "male",
-  heroDescription: `${title} with over ${yearsOfExperience} years of professional experience and ${projectDepthYears} years of project depth. I architect end-to-end SaaS products across web, mobile, and desktop, and ship production-grade AI/ML pipelines.`,
+  heroDescription: `${title} based in Dhaka, with ${yearsOfExperience}+ years of professional experience and ${projectDepthYears} years of project depth. I specialize in backend systems, scalable architecture, and modular SaaS development across web and mobile, including production AI/ML pipelines.`,
   // Short SEO description (<=155 chars) used for meta description / OG / Twitter.
-  seoDescription: `${title} building end-to-end SaaS across web, mobile, and desktop, plus production-grade AI/ML pipelines. ${yearsOfExperience}+ years of experience.`,
-  footerDescription: `${title} specializing in scalable web, mobile, and desktop ecosystems with hands-on AI/ML experience.`,
+  seoDescription:
+    "Full Stack Engineer building modular backend systems, scalable SaaS, and AI-powered products.",
+  footerDescription:
+    "Full Stack Engineer building modular backend systems, scalable SaaS, and AI-powered products.",
   languages: ["English", "Bengali"],
   // Contact
   email: "shakeef.rakin321@gmail.com",

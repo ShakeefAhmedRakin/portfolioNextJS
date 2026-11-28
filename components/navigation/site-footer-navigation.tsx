@@ -2,6 +2,7 @@ import { NavItem } from "@/content/site-navigation";
 import { headingVariants, paragraphVariants } from "../ui/typography";
 import Link from "next/link";
 import { externalLinkProps } from "@/lib/utils/navigation";
+import { GoLinkExternal } from "react-icons/go";
 
 export default function SiteFooterNavigation({
   links,
@@ -25,7 +26,12 @@ export default function SiteFooterNavigation({
                   "text-foreground/65 hover:text-foreground/80 duration-300 hover:underline",
               })}
             >
-              {link.label}
+              {link.label} {link.isExternal && (
+                                      <GoLinkExternal
+                                        size={10}
+                                        className="mb-0.5 inline-block"
+                                      />
+                                    )}
             </Link>
           </li>
         ))}

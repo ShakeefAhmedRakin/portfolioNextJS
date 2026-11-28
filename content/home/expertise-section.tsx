@@ -32,29 +32,29 @@ export const expertiseContent = {
     {
       title: "Full Stack Development",
       points: [
-        "Architecting SaaS products end to end",
-        "Migrating legacy stacks to modern foundations",
-        "Designing public APIs for teams and AI clients",
+        "Architecting end-to-end SaaS products",
+        "Building scalable web and mobile applications",
+        "Designing reusable APIs and product integrations",
+      ],
+      icon: <PiDevices />,
+    },
+    {
+      title: "Backend & System Architecture",
+      points: [
+        "Designing modular, maintainable backend systems",
+        "Building scalable services and data architectures",
+        "Engineering authentication, authorization, and infrastructure",
       ],
       icon: <PiStackMinusFill />,
     },
     {
       title: "AI & Machine Learning",
       points: [
-        "Shipping production AI pipelines",
-        "Training and benchmarking custom models",
-        "Wiring AI into real product flows",
+        "Shipping production-grade AI/ML pipelines",
+        "Integrating LLMs into real-world product workflows",
+        "Building AI-powered features and applications",
       ],
       icon: <RiChatVoiceAiFill />,
-    },
-    {
-      title: "Mobile & Desktop",
-      points: [
-        "Mobile apps sharing one backend with web",
-        "Desktop tools for industrial and research work",
-        "Open source templates for cross platform delivery",
-      ],
-      icon: <PiDevices />,
     },
   ],
 };
